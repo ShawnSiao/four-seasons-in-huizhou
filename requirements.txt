@@ -1,0 +1,6 @@
+numpy>=1.26,<3
+opencv-python>=4.8,<5
+Pillow>=10,<13
+moderngl>=5.10,<6
+# Optional score rebuild
+scipy>=1.11,<2

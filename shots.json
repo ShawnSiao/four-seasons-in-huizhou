@@ -1,0 +1,230 @@
+{
+  "sources": {
+    "21": {
+      "clip": "8507746",
+      "source": "https://www.pexels.com/video/close-up-of-green-tea-leaves-being-placed-in-a-ceramic-cup-8507746/",
+      "credit": "Ivan S",
+      "license": "https://www.pexels.com/license/",
+      "start_seconds": 9.32,
+      "frame_step": 1,
+      "sha256": "857fde09c84d917b82f3908e049e10f98103a27f266a5f12fe1b3bf0b0332b33"
+    },
+    "22": {
+      "clip": "35777905",
+      "source": "https://www.pexels.com/video/serene-pink-lotus-blooming-in-natural-light-35777905/",
+      "credit": "NGUYỄN THÀNH NHƠN",
+      "license": "https://www.pexels.com/license/",
+      "start_seconds": 4.4,
+      "frame_step": 1,
+      "sha256": "418bba157beace8ce8fe7aa3996d7f62b031e97509a2a21d96fb2bb283896d68"
+    },
+    "23": {
+      "clip": "27830872",
+      "source": "https://www.pexels.com/video/raindrops-on-the-surface-of-a-body-of-water-27830872/",
+      "credit": "teyi 徐",
+      "license": "https://www.pexels.com/license/",
+      "start_seconds": 3.83,
+      "frame_step": 1,
+      "sha256": "74e302314758a9a230f1b2bbfa31cd82f57173174d534127c6c39bdabaeaebbf"
+    },
+    "24": {
+      "clip": "39886352",
+      "source": "https://www.pexels.com/video/39886352/",
+      "credit": "Pexels 39886352",
+      "license": "https://www.pexels.com/license/",
+      "start_seconds": 16.11,
+      "frame_step": 2,
+      "sha256": "520db4e202e6ad55737755ce294722dff2cee41356d9a60c77d52919165795a0"
+    },
+    "25": {
+      "clip": "37887074",
+      "source": "https://www.pexels.com/video/close-up-of-rice-plants-in-a-field-37887074/",
+      "credit": "Hữu Thịnh 79",
+      "license": "https://www.pexels.com/license/",
+      "start_seconds": 1.2,
+      "frame_step": 1,
+      "sha256": "0323678d72a4e032f4a108f705c8e49e8ec8d44475a284ba3d3604fa50bb2f5e"
+    },
+    "26": {
+      "clip": "39886351",
+      "source": "https://www.pexels.com/video/39886351/",
+      "credit": "Pexels 39886351",
+      "license": "https://www.pexels.com/license/",
+      "start_seconds": 27.5,
+      "frame_step": 2,
+      "sha256": "e03f55411025abe2d655c5dea83a879283249f6d3f5d25d14edb8a50fd4c2dfd"
+    }
+  },
+  "other_visuals": "生成场景、三维摄影机和特效合成。素材中的地点与季节未经拍摄者或 GPS 逐一确认。",
+  "fps": 24,
+  "timeline": [
+    {
+      "number": 1,
+      "name": "云起徽州",
+      "start": 0,
+      "end_exclusive": 90,
+      "asset": "01-shitan.png"
+    },
+    {
+      "number": 2,
+      "name": "桃枝与马头墙",
+      "start": 90,
+      "end_exclusive": 135,
+      "asset": "02-blossom.png"
+    },
+    {
+      "number": 3,
+      "name": "花田",
+      "start": 135,
+      "end_exclusive": 195,
+      "asset": "03-flowers.png"
+    },
+    {
+      "number": 4,
+      "name": "茶山",
+      "start": 195,
+      "end_exclusive": 240,
+      "asset": "04-tea.png"
+    },
+    {
+      "number": 5,
+      "name": "拨茶",
+      "start": 240,
+      "end_exclusive": 285,
+      "asset": 21
+    },
+    {
+      "number": 6,
+      "name": "一江春水",
+      "start": 285,
+      "end_exclusive": 360,
+      "asset": "05-river.png"
+    },
+    {
+      "number": 7,
+      "name": "青绿徽州",
+      "start": 360,
+      "end_exclusive": 450,
+      "asset": "06-nanhu.png"
+    },
+    {
+      "number": 8,
+      "name": "荷",
+      "start": 450,
+      "end_exclusive": 495,
+      "asset": 22
+    },
+    {
+      "number": 9,
+      "name": "落檐",
+      "start": 495,
+      "end_exclusive": 540,
+      "asset": "07-eaves.png"
+    },
+    {
+      "number": 10,
+      "name": "涟漪",
+      "start": 540,
+      "end_exclusive": 585,
+      "asset": 23
+    },
+    {
+      "number": 11,
+      "name": "竹海",
+      "start": 585,
+      "end_exclusive": 645,
+      "asset": "08-bamboo.png"
+    },
+    {
+      "number": 12,
+      "name": "雨后河谷",
+      "start": 645,
+      "end_exclusive": 720,
+      "asset": 24
+    },
+    {
+      "number": 13,
+      "name": "人间徽州",
+      "start": 720,
+      "end_exclusive": 810,
+      "asset": "11-tachuan.png"
+    },
+    {
+      "number": 14,
+      "name": "稻穗",
+      "start": 810,
+      "end_exclusive": 840,
+      "asset": 25
+    },
+    {
+      "number": 15,
+      "name": "蜻蜓",
+      "start": 840,
+      "end_exclusive": 885,
+      "asset": "12-rice.png"
+    },
+    {
+      "number": 16,
+      "name": "晒秋",
+      "start": 885,
+      "end_exclusive": 945,
+      "asset": "13-huangling.png"
+    },
+    {
+      "number": 17,
+      "name": "柿子",
+      "start": 945,
+      "end_exclusive": 990,
+      "asset": "14-persimmon.png"
+    },
+    {
+      "number": 18,
+      "name": "日暮",
+      "start": 990,
+      "end_exclusive": 1080,
+      "asset": "15-dusk.png"
+    },
+    {
+      "number": 19,
+      "name": "梦回徽州",
+      "start": 1080,
+      "end_exclusive": 1170,
+      "asset": "16-snow.png"
+    },
+    {
+      "number": 20,
+      "name": "红梅",
+      "start": 1170,
+      "end_exclusive": 1215,
+      "asset": "17-plum.png"
+    },
+    {
+      "number": 21,
+      "name": "深巷",
+      "start": 1215,
+      "end_exclusive": 1260,
+      "asset": "18-alley.png"
+    },
+    {
+      "number": 22,
+      "name": "鱼灯",
+      "start": 1260,
+      "end_exclusive": 1317,
+      "asset": "19-fish.png"
+    },
+    {
+      "number": 23,
+      "name": "灯火",
+      "start": 1317,
+      "end_exclusive": 1350,
+      "asset": 26
+    },
+    {
+      "number": 24,
+      "name": "四季徽州",
+      "start": 1350,
+      "end_exclusive": 1440,
+      "asset": "20-home.png"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Four Seasons in Huizhou · 四季徽州</title>
+<meta name="description" content="A year in southern Anhui in one minute. A short film in four chapters by Mach Narration.">
+<meta name="theme-color" content="#101715">
+<meta property="og:title" content="Four Seasons in Huizhou · 四季徽州">
+<meta property="og:description" content="A year in southern Anhui. Four seasons, 24 shots, one minute.">
+<meta property="og:type" content="video.other">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#101715;color:#f2edde;line-height:1.4;font-family:system-ui,-apple-system,'Segoe UI',sans-serif}
+main{width:min(94vw,1290px,calc((100svh - 176px)*1.778));min-width:min(94vw,710px);margin:auto;padding:18px 0 24px}
+header,footer,nav,.by{display:flex;align-items:baseline;justify-content:space-between;gap:.75rem}
+h1{font:normal clamp(22px,2vw,36px)/1.25 Georgia,'Times New Roman',serif;margin:0 0 14px;letter-spacing:-.02em}
+h1 span{display:inline-block;font:normal .75em KaiTi,'Songti SC',serif;letter-spacing:.12em;color:#d9bb87;margin-left:12px}
+.by,footer{color:#b4bdb2;font-size:12px;letter-spacing:.03em}
+video{display:block;width:100%;aspect-ratio:16/9;object-fit:contain;background:#090c0a}
+nav{gap:8px;margin-top:12px}
+button{flex:1;color:#d1d6ca;font:normal clamp(15px,1.15vw,19px) Georgia,serif;background:none;border:0;text-align:left;cursor:pointer;padding:12px 0 14px;border-top:2px solid #44504a;transition:color .18s,border-color .18s}
+button[aria-current=true],button:hover{border-color:#e3af66;color:#f2cd94}
+time{display:inline-block;margin-left:12px;font:11px ui-monospace,Consolas,monospace;color:#a7afa5}
+footer{border-top:1px solid #304037;padding-top:12px;align-items:center;flex-wrap:wrap}
+a{color:inherit;text-underline-offset:4px}a:hover{color:white}
+footer div{display:flex;gap:18px}
+:focus-visible{outline:2px solid #f7cc88;outline-offset:3px}
+@media(max-width:740px){main{padding:9svh 0 24px;width:100%;min-width:0}header,footer,nav{margin-left:5vw;margin-right:5vw}header{display:block}h1{margin-bottom:5px}h1 span{font-size:.63em;margin-left:5px}.by{margin-bottom:16px}time{margin:6px 0 0;display:block}nav{gap:6px}footer{font-size:11px}}
+@media(orientation:landscape) and (max-height:520px){main{width:100%;padding:0;min-width:0}header{display:none}video{height:100svh}nav,footer{margin-inline:4vw}}
+</style></head>
+<body><main>
+<header><h1>Four Seasons in Huizhou <span lang="zh-Hans">四季徽州</span></h1><span class="by">Southern Anhui, China · 60 seconds</span></header>
+<video id="film" preload="metadata" controls playsinline poster="poster.jpg" aria-label="Four Seasons in Huizhou, a short film with music and natural sound" src="film.mp4">
+<a href="film.mp4">Watch the film</a></video>
+<nav aria-label="Play a season">
+<button data-start="0" aria-current="true">Spring<time>00:00</time></button>
+<button data-start="15">Summer<time>00:15</time></button>
+<button data-start="30">Autumn<time>00:30</time></button>
+<button data-start="45">Winter<time>00:45</time></button>
+</nav>
+<footer><span>A film by @Mach_Narration</span><div><a href="prompt.txt">Prompt</a><a href="credits.txt">Credits</a><a id="src" href="https://github.com/ShawnSiao/four-seasons-in-huizhou">Source</a></div></footer>
+</main><script>
+const film=document.querySelector('video'), chapters=[...document.querySelectorAll('button')];
+const mark=()=>chapters.forEach(b=>b.setAttribute('aria-current',Number(b.dataset.start)===Math.min(45,15*Math.floor(film.currentTime/15))));
+for(const b of chapters)b.onclick=()=>{film.currentTime=Number(b.dataset.start);film.play().catch(()=>film.focus());mark()};
+film.addEventListener('timeupdate',mark);film.addEventListener('seeked',mark);
+if(location.protocol==='file:')document.querySelector('#src').hidden=true;
+if(window.VTTCue){
+ const en=film.addTextTrack('subtitles','English · Title translations','en');
+ const titles=['Spring · Clouds rise over Huizhou','Summer · Huizhou in green','Autumn · Life in Huizhou','Winter · A dream of Huizhou','Four Seasons in Huizhou'];
+ [0,15,30,45,56.25].forEach((s,i)=>en.addCue(new VTTCue(s+0.2,s+(i===4?3.64:3.36),titles[i])));
+ en.mode='hidden';
+}
+</script></body></html>
